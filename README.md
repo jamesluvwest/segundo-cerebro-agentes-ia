@@ -51,9 +51,10 @@ Configuração aplicada na aba **Personalizar** do chat do Gemini Notebook:
 
 ## 📸 Prints das Citações no Chat
 
-![Evidência 1 - Fluxo de Controle e Citações](evidencia-01.png)
+![Evidência 1 - Fluxo de Controle e Citações](evidencia-01.png.png)
 
-![Evidência 2 - Padrões de Orquestração e Citações](evidencia-02.png)
+![Evidência 2 - Padrões de Orquestração e Citações](evidencia-02.png.png)
+
 
 ---
 
